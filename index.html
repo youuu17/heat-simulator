@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>熱シミュレーター</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>🔥 熱シミュレーター</h1>
+    <p>物体が時間とともに何℃になるか計算してみよう</p>
+  </header>
+
+  <main>
+
+    <!-- 入力 -->
+    <section class="card">
+
+      <h2>⚙️ 条件を入力</h2>
+
+      <label>
+        素材
+        <select id="material">
+          <option value="900">アルミニウム（比熱 900）</option>
+          <option value="450">鉄（比熱 450）</option>
+          <option value="490">銅（比熱 490）</option>
+          <option value="500">ステンレス（比熱 500）</option>
+          <option value="4180">水（比熱 4180）</option>
+        </select>
+      </label>
+
+      <label>
+        初期温度（℃）
+        <input type="number" id="initialTemp" value="20">
+      </label>
+
+      <label>
+        質量（kg）
+        <input type="number" id="mass" value="1" min="0.001" step="0.001">
+      </label>
+
+      <label>
+        加熱パワー（W）
+        <input type="number" id="power" value="100" min="0">
+      </label>
+
+      <label>
+        加熱時間（秒）
+        <input type="number" id="time" value="60" min="1">
+      </label>
+
+      <button onclick="calculate()">
+        🔥 計算する
+      </button>
+
+    </section>
+
+
+    <!-- 結果 -->
+    <section class="card">
+
+      <h2>🌡️ 結果</h2>
+
+      <div class="result">
+        <span>最終温度</span>
+        <strong id="finalTemp">---</strong>
+      </div>
+
+      <div class="result">
+        <span>温度上昇</span>
+        <strong id="deltaTemp">---</strong>
+      </div>
+
+      <div class="result">
+        <span>加えた熱量</span>
+        <strong id="heatEnergy">---</strong>
+      </div>
+
+    </section>
+
+
+    <!-- グラフ -->
+    <section class="card">
+
+      <h2>📈 温度変化グラフ</h2>
+
+      <canvas id="temperatureChart"></canvas>
+
+    </section>
+
+
+    <!-- 温度表 -->
+    <section class="card">
+
+      <h2>📊 温度表</h2>
+
+      <div class="tableWrapper">
+
+        <table>
+
+          <thead>
+            <tr>
+              <th>時間</th>
+              <th>温度</th>
+              <th>温度上昇</th>
+            </tr>
+          </thead>
+
+          <tbody id="temperatureTable">
+          </tbody>
+
+        </table>
+
+      </div>
+
+    </section>
+
+
+    <!-- 計算式 -->
+    <section class="card">
+
+      <h2>🧮 計算式</h2>
+
+      <div id="formula">
+
+        <p>
+          条件を入力して「計算する」を押してください。
+        </p>
+
+      </div>
+
+    </section>
+
+    <a href="howto.html" class="howto-button">
+  📖 使い方
+    </a>
+
+    <a href="about.html" class="about-button">
+  ⭐️このシミュレーターについて
+</a>
+
+<a href="heat-properties.html" class="properties-button">
+  🔥 熱の性質について
+</a>
+  </main>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>

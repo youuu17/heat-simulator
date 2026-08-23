@@ -1,0 +1,186 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  color: #0c0c0b;
+}
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+  background: #111;
+  color: white;
+}
+
+header h1 {
+  margin: 0 0 10px;
+  font-size: 32px;
+}
+
+header p {
+  margin: 0;
+  color: #ccc;
+}
+
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+label {
+  display: block;
+  margin-bottom: 18px;
+  font-weight: bold;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 7px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background: #111;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.result {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.result strong {
+  font-size: 22px;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background: #f1f1f1;
+}
+
+#formula {
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 10px;
+  line-height: 2;
+  overflow-x: auto;
+}
+
+.formula-main {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+
+  header h1 {
+    font-size: 26px;
+  }
+
+  .card {
+    padding: 18px;
+  }
+
+}
+.howto-button {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #111;
+  color: #fbfbfb;
+  border: 2px solid #fefdf9;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.howto-button:hover {
+  background: #f7f6f4;
+  color: #111;
+}
+h2{
+  color: #090909;/*文字色*/
+  padding: 0.5em 0;/*上下の余白*/
+  border-top: solid 3px #364e96;/*上線*/
+  border-bottom: solid 3px #364e96;/*下線*/
+}
+
+.about-button {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #111;
+  color: #f3f3f2;
+  border: 2px solid #f7f6f4;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.about-button:hover {
+  background: #f8f8f6;
+  color: #111;
+}
+
+.properties-button {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #111;
+  color: #f5f4f0;
+  border: 2px solid #fbfaf8;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.properties-button:hover {
+  background: #fcfcfb;
+  color: #111;
+}
